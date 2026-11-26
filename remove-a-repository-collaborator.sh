@@ -6,7 +6,7 @@
 
 if [ -z "$1" ]
   then
-    username=${default_collaborator}
+    username=${repo_collaborator}
   else
     username=$1
 fi
