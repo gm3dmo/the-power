@@ -1,6 +1,6 @@
 .  ./.gh-api-examples.conf
 
-# https://docs.github.com/en/graphql/reference/mutations#createipallowlistentry
+# https://docs.github.com/en/enterprise-cloud@latest/graphql/reference/enterprise-admin#mutation-createipallowlistentry
 
 echo "Audit log entry: action:ip_allow_list_entry.create" >&2
 
